@@ -1,6 +1,6 @@
 import qrcode
 
-input_URL = "https://www.github.com/"
+input_URL = input("Enter URL or text: ")
 
 qr = qrcode.QRCode(
     version=1,
@@ -12,7 +12,7 @@ qr = qrcode.QRCode(
 qr.add_data(input_URL)
 qr.make(fit=True)
 
-img = qr.make_image(fill_color="red", back_color="white")
+img = qr.make_image(fill_color="navy", back_color="white")
 img.save("url_qrcode.png")
 
 print(qr.data_list)
